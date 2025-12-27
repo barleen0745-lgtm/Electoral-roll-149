@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Electoral Roll 2026 - Part 149</title>
+  <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --accent-color: #e74c3c;
+            --light-bg: #f4f7f6;
+            --text-color: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light-bg);
+            color: var(--text-color);
+        }
+
+        /* Header Styles */
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 1rem 2rem;
+            text-align: center;
+        }
+
+        header h1 { margin: 0; font-size: 1.8rem; }
+        header p { margin: 5px 0 0; opacity: 0.8; }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Dashboard Cards */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            border-left: 5px solid var(--secondary-color);
+        }
+
+        .card h3 { margin-top: 0; color: var(--primary-color); font-size: 1rem; text-transform: uppercase; letter-spacing: 1px;}
+        .card .number { font-size: 2rem; font-weight: bold; color: var(--text-color); }
+        .card .detail { font-size: 0.9rem; color: #666; margin-top: 5px; }
+
+        /* Map/Location Section */
+        .location-section {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        /* Voter List Section */
+        .voter-section {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .search-bar {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 1rem;
+            box-sizing: border-box;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            text-align: left;
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background-color: var(--primary-color);
+            color: white;
+        }
+
+        tr:hover { background-color: #f1f1f1; }
+
+        .tag {
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+        .tag-male { background-color: #d6eaf8; color: #2980b9; }
+        .tag-female { background-color: #fadbd8; color: #c0392b; }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            color: #777;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Table */
+        @media (max-width: 600px) {
+            .stats-grid { grid-template-columns: 1fr; }
+            table, thead, tbody, th, td, tr { display: block; }
+            thead tr { position: absolute; top: -9999px; left: -9999px; }
+            tr { margin-bottom: 15px; border: 1px solid #ccc; }
+            td { border: none; position: relative; padding-left: 50%; }
+            td:before { position: absolute; top: 12px; left: 6px; width: 45%; padding-right: 10px; white-space: nowrap; font-weight: bold; content: attr(data-label); }
+        }
+    </style>
+ </head>
+ <body>
+  <header>
+   <h1>Electoral Roll 2026</h1>
+   <p>Assembly Constituency: 1-MEKLIGANJ (SC) | Part No. 149</p>
+  </header>
+  <div class="container">
+   <div class="stats-grid">
+    <div class="card">
+     <h3>Total Electors</h3>
+     <div class="number">1,290</div>
+     <div class="detail">Updation Date: 16-12-2025</div>
+    </div>
+    <div class="card" style="border-left-color: #2980b9;">
+     <h3>Male Voters</h3>
+     <div class="number">655</div>
+     <div class="detail">50.7% of Total</div>
+    </div>
+    <div class="card" style="border-left-color: #c0392b;">
+     <h3>Female Voters</h3>
+     <div class="number">635</div>
+     <div class="detail">49.3% of Total</div>
+    </div>
+    <div class="card" style="border-left-color: #27ae60;">
+     <h3>Part Details</h3>
+     <div class="detail">
+      <strong>Area:</strong> Bara Haldibari, Baladanga Simultala
+     </div>
+     <div class="detail">
+      <strong>Pin Code:</strong> 735122
+     </div>
+    </div>
+   </div>
+   <div class="location-section">
+    <h2>Polling Station Details</h2>
+    <p><strong>Station Name:</strong> 149 Baladanga Shimultala S. C. Primary School</p>
+    <p><strong>Address:</strong> Baladanga Shimultala S. C. Primary School, Baladanga Shimultala</p>
+    <p><strong>Police Station:</strong> Haldibari | <strong>District:</strong> Coochbehar</p>
+   </div>
+   <div class="voter-section">
+    <h2>Voter List (Sample)</h2>
+    <p><em>Search by Name, House Number, or EPIC ID.</em></p>
+    <input type="text" id="searchInput" class="search-bar" placeholder="Start typing to search..." onkeyup="filterTable()">
+    <table id="voterTable">
+     <thead>
+      <tr>
+       <th>Serial No</th>
+       <th>Name</th>
+       <th>Guardian's Name</th>
+       <th>House No</th>
+       <th>Age</th>
+       <th>Gender</th>
+       <th>EPIC ID</th>
+      </tr>
+     </thead>
+     <tbody id="tableBody"></tbody>
+    </table>
+    <p style="text-align: center; margin-top: 20px; color: #888; font-size: 0.9em;">*[span_3](start_span)Displaying sample data digitized from Draft Roll Page 3[span_3](end_span).
+     <br>
+     Full list requires full digitization of 1290 records.</p>
+   </div>
+  </div>
+  <footer>
+   [span_4](start_span)
+   <p>Source Data: ELECTORAL ROLL 2026 S25 West Bengal - Draft Roll Revision 1[span_4](end_span)</p>
+   <p>Generated for informational purposes.</p>
+  </footer>
+  <script>
+    [span_5](start_span)// Sample Data extracted from Page 3 of the PDF[span_5](end_span)
+    // In a real production scenario, this array would contain all 1290 records.
+    const voters = [
+        { serial: 1, name: "Khatun Marjbina", guardian: "Maha Aaktar Hosen (H)", house: "10142", age: 54, gender: "Female", epic: "WB/03/001/537110" },
+        { serial: 2, name: "Sarkar Taiyabul", guardian: "Tachhakinauddin (F)", house: "n0079", age: 55, gender: "Male", epic: "WB/03/001/537006" },
+        { serial: 3, name: "Md Majibar Rahaman", guardian: "Maha Cheramaddin (F)", house: "n0144", age: 78, gender: "Male", epic: "WB/03/001/537023" },
+        { serial: 4, name: "Md Tahidul Hoque", guardian: "Md Abdul Gani (F)", house: "0002", age: 34, gender: "Male", epic: "NEV2035970" },
+        { serial: 5, name: "Jahirul Islam", guardian: "Md. Abdul Rahaman (F)", house: "n0061", age: 31, gender: "Male", epic: "NEV1532670" },
+        { serial: 6, name: "Khatun Amina", guardian: "Maha Samasul Hak (H)", house: "n0053", age: 57, gender: "Female", epic: "WB/03/001/537492" },
+        { serial: 7, name: "Tanjina Khatun", guardian: "Abdul Rahamani (F)", house: "n0061", age: 34, gender: "Female", epic: "NEV1435924" },
+        { serial: 8, name: "Khatun Begam", guardian: "Malijuddin (H)", house: "10062", age: 72, gender: "Female", epic: "WB/03/001/537434" },
+        { serial: 9, name: "Md Ruhal Amin", guardian: "Mafijuddin (F)", house: "n0062", age: 57, gender: "Male", epic: "WB/03/001/537388" },
+        { serial: 10, name: "Rejaul Mahammad", guardian: "Mahammad Debaru (F)", house: "Baladanga Shimultala", age: 24, gender: "Male", epic: "NEV2492197" },
+        { serial: 11, name: "Aktar Hossain", guardian: "Cheramaddin Md (F)", house: "n0142", age: 62, gender: "Male", epic: "NEV2683217" },
+        { serial: 12, name: "Abu Rayhan Sarkar", guardian: "Abdul Kader Sarkar (F)", house: "n0047", age: 44, gender: "Male", epic: "HJK1490242" }
+    ];
+
+    const tableBody = document.getElementById('tableBody');
+
+    function renderTable(data) {
+        tableBody.innerHTML = "";
+        data.forEach(voter => {
+            const row = document.createElement('tr');
+            
+            // Gender Styling
+            const genderClass = voter.gender === "Male" ? "tag-male" : "tag-female";
+
+            row.innerHTML = `
+                <td data-label="Serial No">${voter.serial}</td>
+                <td data-label="Name"><strong>${voter.name}</strong></td>
+                <td data-label="Guardian">${voter.guardian}</td>
+                <td data-label="House No">${voter.house}</td>
+                <td data-label="Age">${voter.age}</td>
+                <td data-label="Gender"><span class="tag ${genderClass}">${voter.gender}</span></td>
+                <td data-label="EPIC ID">${voter.epic}</td>
+            `;
+            tableBody.appendChild(row);
+        });
+    }
+
+    function filterTable() {
+        const input = document.getElementById('searchInput');
+        const filter = input.value.toUpperCase();
+        
+        const filteredData = voters.filter(voter => {
+            return voter.name.toUpperCase().includes(filter) || 
+                   voter.epic.toUpperCase().includes(filter) ||
+                   voter.house.toUpperCase().includes(filter);
+        });
+
+        renderTable(filteredData);
+    }
+
+    // Initial Render
+    renderTable(voters);
+
+</script>
+ </body>
+</html>
